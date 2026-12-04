@@ -1,0 +1,8 @@
+shopping = ["bread", "milk", "eggs"]
+
+shopping.append("rice")
+shopping.insert(1, "sugar")
+shopping.remove("milk")
+popped = shopping.pop()
+
+print("popped", popped, "final", shopping)
