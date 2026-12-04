@@ -1,0 +1,17 @@
+marks = [78, 92, 65, 88, 54]
+
+total = sum(marks)
+average = total / len(marks)
+highest = max(marks)
+lowest = min(marks)
+
+count = 0
+for m in marks:
+    if m > 70:
+        count += 1
+
+print("total:", total)
+print("average:", average)
+print("highest:", highest)
+print("lowest:", lowest)
+print("above 70:", count)

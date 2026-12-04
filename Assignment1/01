@@ -1,2 +1,6 @@
-print ("hello")
-print("my")
+cities = ["Lahore", "Karachi", "Multan", "Quetta", "Peshawar"]
+
+print(cities[0])       # first city
+print(cities[-1])       # last city
+print(cities[1:4])      # middle three cities
+print(cities[::-1])     # whole list reversed
