@@ -1,0 +1,6 @@
+def split_bill(total, people, tip_percent=10):
+    total_with_tip = total + (total * tip_percent / 100)
+    return round(total_with_tip / people, 2)
+
+print(split_bill(3000, 4))      # 825.0
+print(split_bill(2500, 3, 0))   # 833.33
