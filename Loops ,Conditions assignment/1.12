@@ -1,0 +1,17 @@
+while True:
+    password = input("Enter password: ")
+
+    has_digit = False
+    has_capital = False
+
+    for ch in password:
+        if ch.isdigit():
+            has_digit = True
+        if ch.isupper():
+            has_capital = True
+
+    if len(password) >= 8 and has_digit and has_capital:
+        print("Password accepted")
+        break
+    else:
+        print("weak - try again")
