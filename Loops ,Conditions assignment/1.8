@@ -1,0 +1,20 @@
+nums = [3, 5, 3, 8, 5, 3, 9]
+
+counts = {}
+for n in nums:
+    if n in counts:
+        counts[n] += 1
+    else:
+        counts[n] = 1
+
+unique = list(counts.keys())
+print("unique", unique)
+
+most_frequent = nums[0]
+max_count = 0
+for num, c in counts.items():
+    if c > max_count:
+        max_count = c
+        most_frequent = num
+
+print("most frequent", most_frequent, f"({max_count} times)")
