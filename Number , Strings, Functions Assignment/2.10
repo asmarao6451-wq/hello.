@@ -1,0 +1,24 @@
+def is_even(n):
+    return n % 2 == 0
+
+def is_prime(n):
+    if n < 2:
+        return False
+    for i in range(2, n):
+        if n % i == 0:
+            return False
+    return True
+
+def digit_sum(n):
+    total = 0
+    for ch in str(n):
+        total += int(ch)
+    return total
+
+def analyze(n):
+    num_digits = len(str(n))
+    is_palindrome = str(n) == str(n)[::-1]
+    return (is_even(n), is_prime(n), num_digits, digit_sum(n), is_palindrome)
+
+print(analyze(121)) # (False, False, 3, 4, True)
+print(analyze(13))  # (False, True, 2, 4, False)
