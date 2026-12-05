@@ -1,0 +1,20 @@
+class Temperature:
+    def __init__(self, celsius):
+        self.__celsius = celsius
+
+    def get_celsius(self):
+        return self.__celsius
+
+    def set_celsius(self, value):
+        if value < -273.15:
+            print("Cannot go below absolute zero")
+            return
+        self.__celsius = value
+
+    def to_fahrenheit(self):
+        return (self.__celsius * 9/5) + 32
+
+t = Temperature(25)
+print(t.to_fahrenheit()) # 77.0
+t.set_celsius(-300) # refuse, old value rahega
+print(t.get_celsius()) # 25
