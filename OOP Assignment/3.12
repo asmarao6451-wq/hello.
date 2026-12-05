@@ -1,0 +1,39 @@
+class Product:
+    def __init__(self, name, price):
+        self.name = name
+        self.price = price
+
+class Cart:
+    def __init__(self):
+        self.items = {} # name -> [product, qty]
+
+    def add(self, product, qty):
+        if product.name in self.items:
+            self.items[product.name][1] += qty
+        else:
+            self.items[product.name] = [product, qty]
+
+    def remove(self, name):
+        if name in self.items:
+            del self.items[name]
+        else:
+            print(f"{name} not in cart")
+
+    def total(self):
+        total = 0
+        for product, qty in self.items.values():
+            total += product.price * qty
+        if total > 5000:
+            total = total * 0.9
+        return total
+
+    def show(self):
+        for product, qty in self.items.values():
+            print(f"{product.name} x {qty} = {product.price * qty}")
+        print("Total:", self.total())
+
+cart = Cart()
+cart.add(Product("Shirt", 2000), 2)
+cart.add(Product("Shirt", 1)) # quantity badh jayegi
+cart.add(Product("Shoes", 3000), 1)
+cart.show()
