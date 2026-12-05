@@ -1,0 +1,19 @@
+students = [
+    {"name": "Ali", "marks": [80, 75, 90]},
+    {"name": "Sara", "marks": [95, 88, 92]},
+    {"name": "Ahmed", "marks": [55, 62, 48]},
+]
+
+topper = ""
+topper_avg = 0
+
+for s in students:
+    avg = sum(s["marks"]) / len(s["marks"])
+    status = "Pass" if avg >= 60 else "Fail"
+    print(f"{s['name']} {avg:.2f} {status}")
+    
+    if avg > topper_avg:
+        topper_avg = avg
+        topper = s["name"]
+
+print("Topper:", topper)
