@@ -1,0 +1,17 @@
+def class_report(records):
+    total = 0
+    topper = ""
+    top_marks = -1
+    below = []
+    for name, marks in records:
+        total += marks
+        if marks > top_marks:
+            top_marks = marks
+            topper = name
+        if marks < 60:
+            below.append(name)
+    avg = round(total / len(records), 2)
+    return (avg, topper, below)
+
+records = [("Ali", 85), ("Sara", 92), ("Ahmed", 58)]
+print(class_report(records)) # (78.33, 'Sara', ['Ahmed'])
