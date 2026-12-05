@@ -1,0 +1,23 @@
+class Employee:
+    def __init__(self, name, basic_salary):
+        self.name = name
+        self.basic_salary = basic_salary
+
+    def salary(self):
+        return self.basic_salary
+
+    def show(self):
+        print(f"{self.name} - Salary: {self.salary()}")
+
+class Manager(Employee):
+    def __init__(self, name, basic_salary, bonus):
+        super().__init__(name, basic_salary)
+        self.bonus = bonus
+
+    def salary(self):
+        return self.basic_salary + self.bonus
+
+e = Employee("Ali", 50000)
+e.show()
+m = Manager("Sara", 60000, 10000)
+m.show() # Sara - Salary: 70000
