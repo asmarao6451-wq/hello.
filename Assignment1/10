@@ -1,0 +1,23 @@
+students = [("Ali", 85), ("Sara", 92), ("Ahmed", 76), ("Hina", 64)]
+
+# 1. Loop through
+for name, marks in students:
+    print(f"{name} scored {marks}")
+
+# 2. Find the topper
+topper_name = ""
+topper_marks = -1
+for name, marks in students:
+    if marks > topper_marks:
+        topper_marks = marks
+        topper_name = name
+
+print("topper", topper_name, topper_marks)
+
+# 3. Passed students (70 or above)
+passed = []
+for name, marks in students:
+    if marks >= 70:
+        passed.append(name)
+
+print(passed)

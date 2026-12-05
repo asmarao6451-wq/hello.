@@ -1,0 +1,11 @@
+a = [1, 2, 3]
+b = a
+c = a.copy()
+
+a.append(4)
+
+print(a)
+print(b)
+print(c)
+# b changed because b = a means both point to same list.
+# c did not change because c = a.copy() makes a new separate list.

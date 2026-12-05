@@ -1,0 +1,17 @@
+student = ("BSIT-12", "Sara", 88)
+
+# 1. Unpack
+roll_no, name, marks = student
+print(f"Roll No: {roll_no}")
+print(f"Name: {name}")
+print(f"Marks: {marks}")
+
+# 2. Try to update - this will give error
+# student[2] = 95
+# TypeError: 'tuple' object does not support item assignment
+
+# 3. Correct way
+temp_list = list(student)
+temp_list[2] = 95
+student = tuple(temp_list)
+print(student)
