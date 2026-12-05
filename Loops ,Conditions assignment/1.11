@@ -1,0 +1,25 @@
+balance = 10000
+history = []
+
+while True:
+    print("\n1. Deposit  2. Withdraw  3. Check balance  4. Exit")
+    choice = input("Choose: ")
+
+    if choice == "1":
+        amount = int(input("Deposit amount: "))
+        balance += amount
+        history.append(f"Deposited {amount}")
+    elif choice == "2":
+        amount = int(input("Withdraw amount: "))
+        if amount > balance:
+            print("Insufficient balance")
+        else:
+            balance -= amount
+            history.append(f"Withdrew {amount}")
+    elif choice == "3":
+        print("Balance:", balance)
+    elif choice == "4":
+        print("History:")
+        for h in history:
+            print(h)
+        break
