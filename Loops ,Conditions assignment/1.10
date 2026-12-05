@@ -1,0 +1,25 @@
+cart = {}
+
+while True:
+    print("\n1. Add item  2. View cart  3. Checkout")
+    choice = input("Choose: ")
+
+    if choice == "1":
+        name = input("Item name: ")
+        price = int(input("Price: "))
+        cart[name] = price
+    elif choice == "2":
+        total = 0
+        for item, price in cart.items():
+            print(item, price)
+            total += price
+        print("Total:", total)
+    elif choice == "3":
+        total = sum(cart.values())
+        print("Total:", total)
+        if total > 5000:
+            total = total * 0.9
+            print("After 10% off:", total)
+        break
+    else:
+        print("Invalid choice")
