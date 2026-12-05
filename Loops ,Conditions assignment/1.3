@@ -1,0 +1,12 @@
+prices = [450, 1200, 300, 980, 75]
+
+highest = prices[0]
+lowest = prices[0]
+
+for p in prices:
+    if p > highest:
+        highest = p
+    if p < lowest:
+        lowest = p
+
+print("Highest:", highest, "Lowest:", lowest)
