@@ -1,0 +1,8 @@
+def check_guesses(secret, guesses, max_tries=5):
+    for i in range(min(len(guesses), max_tries)):
+        if guesses[i] == secret:
+            return f"Won in {i+1} tries"
+    return f"Lost, the number was {secret}"
+
+print(check_guesses(7, [3, 9, 7]))       # 'Won in 3 tries'
+print(check_guesses(7, [1, 2, 3, 4, 5, 7])) # 'Lost, the number was 7'
