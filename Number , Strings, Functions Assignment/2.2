@@ -1,0 +1,7 @@
+def format_name(name):
+    words = name.split()
+    full = " ".join(word.capitalize() for word in words)
+    initials = ".".join(word[0].upper() for word in words)
+    return (full, initials)
+
+print(format_name("  muhammad ali khan ")) # ('Muhammad Ali Khan', 'M.A.K')
