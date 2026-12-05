@@ -1,0 +1,30 @@
+class Battery:
+    def __init__(self):
+        self.charge = 100
+
+    def use(self, hours):
+        self.charge -= 20 * hours
+        if self.charge < 0:
+            self.charge = 0
+
+    def recharge(self):
+        self.charge = 100
+        print("Battery fully charged")
+
+class Laptop:
+    def __init__(self):
+        self.battery = Battery()  # composition
+
+    def work(self, hours):
+        self.battery.use(hours)
+        print(f"Battery left: {self.battery.charge}%")
+        if self.battery.charge < 20:
+            print("Warning: Low battery! Please plug in")
+
+    def plug_in(self):
+        self.battery.recharge()
+
+l = Laptop()
+l.work(2)
+l.work(3)
+l.plug_in()
