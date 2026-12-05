@@ -1,0 +1,14 @@
+def count_types(text):
+    letters = digits = spaces = others = 0
+    for ch in text:
+        if ch.isalpha():
+            letters += 1
+        elif ch.isdigit():
+            digits += 1
+        elif ch == " ":
+            spaces += 1
+        else:
+            others += 1
+    return (letters, digits, spaces, others)
+
+print(count_types("Pakistan 2026!")) # (8, 4, 1, 1)
