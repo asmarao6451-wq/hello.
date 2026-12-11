@@ -34,6 +34,6 @@ class Cart:
 
 cart = Cart()
 cart.add(Product("Shirt", 2000), 2)
-cart.add(Product("Shirt", 1)) # quantity badh jayegi
+cart.add(Product("Shirt", 1)) 
 cart.add(Product("Shoes", 3000), 1)
 cart.show()
