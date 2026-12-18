@@ -1,0 +1,295 @@
+/* Refined CSS for Sweet Crumbs Bakery */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --cream: #fff8f0;
+    --light-pink: #fce4ec;
+    --pink: #e8a4b8;
+    --brown: #70452f;
+    --dark-brown: #4b2e20;
+    --white: #ffffff;
+    --text: #5c514b;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--white);
+    padding: 18px 8%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: var(--brown);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--pink);
+}
+
+#home {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: var(--light-pink);
+}
+
+#home h1 {
+    color: var(--dark-brown);
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+#home p {
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+#home a,
+.pricing-card a {
+    display: inline-block;
+    background-color: var(--brown);
+    color: var(--white);
+    padding: 12px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+#home a:hover,
+.pricing-card a:hover {
+    background-color: var(--dark-brown);
+    transform: translateY(-2px);
+}
+
+section {
+    padding: 65px 8%;
+}
+
+section h2 {
+    text-align: center;
+    color: var(--dark-brown);
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.services-container,
+.pricing-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card,
+.pricing-card {
+    background-color: var(--white);
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #f0ded3;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover,
+.pricing-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(112, 69, 47, 0.12);
+}
+
+.service-card h3,
+.pricing-card h3 {
+    color: var(--brown);
+    margin-bottom: 10px;
+}
+
+.service-card strong {
+    display: inline-block;
+    color: var(--dark-brown);
+    margin-top: 12px;
+}
+
+.pricing-card h2,
+.pricing-card p {
+    color: var(--dark-brown);
+    margin-bottom: 15px;
+}
+
+.pricing-card ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.pricing-card li {
+    margin: 8px 0;
+}
+
+#reviews {
+    background-color: var(--light-pink);
+}
+
+.review-card {
+    background-color: var(--white);
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 650px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.review-card h3 {
+    color: var(--brown);
+}
+
+.review-card p:first-of-type {
+    color: #d18a35;
+    letter-spacing: 3px;
+}
+
+form {
+    max-width: 600px;
+    margin: auto;
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 12px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--brown);
+    font-weight: 500;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #d8c5b9;
+    border-radius: 7px;
+    font-family: inherit;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: var(--pink);
+    box-shadow: 0 0 0 3px rgba(232, 164, 184, 0.2);
+}
+
+form button {
+    background-color: var(--brown);
+    color: var(--white);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: var(--dark-brown);
+}
+
+#location iframe {
+    display: block;
+    width: 100%;
+    border: 0;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: var(--dark-brown);
+    color: var(--white);
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+footer a {
+    color: var(--light-pink);
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+    .services-container,
+    .pricing-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 15px;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav div {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 5px 8px;
+    }
+
+    #home {
+        padding: 70px 15px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 45px 15px;
+    }
+
+    .services-container,
+    .pricing-container {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        padding: 20px;
+    }
+}
+

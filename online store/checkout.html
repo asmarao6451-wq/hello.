@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | TechNest</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <h2 class="logo">TechNest</h2>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="product.html">Product</a>
+            <a href="cart.html">Cart</a>
+            <a href="checkout.html">Checkout</a>
+        </nav>
+    </header>
+
+    <section class="page">
+        <h1>Checkout</h1>
+
+        <form class="form">
+            <label for="name">Name</label>
+            <input type="text" id="name">
+
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone">
+
+            <label for="email">Email</label>
+            <input type="email" id="email">
+
+            <label for="city">City</label>
+            <select id="city">
+                <option>Bahawalpur</option>
+                <option>Lahore</option>
+                <option>Karachi</option>
+                <option>Islamabad</option>
+            </select>
+
+            <label for="address">Full Address</label>
+            <textarea id="address" rows="3"></textarea>
+
+            <p>Payment Method</p>
+            <input type="radio" name="payment" id="cod" checked>
+            <label for="cod" class="inline">Cash on Delivery</label>
+            <input type="radio" name="payment" id="card">
+            <label for="card" class="inline">Card</label>
+
+            <button type="submit" class="btn">Place Order</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>TechNest 2026 | Phone: 0318-6025153</p>
+    </footer>
+</body>
+</html>

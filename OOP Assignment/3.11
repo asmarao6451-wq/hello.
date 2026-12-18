@@ -34,6 +34,6 @@ lib = Library()
 lib.add_book(Book("Python Basics", "Ali"))
 lib.add_book(Book("OOP", "Sara"))
 lib.issue("OOP")
-lib.issue("OOP") # already issued wala case
-lib.issue("Java") # not found wala case
+lib.issue("OOP") 
+lib.issue("Java") 
 lib.show()

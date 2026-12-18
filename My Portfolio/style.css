@@ -1,0 +1,83 @@
+body {
+  background-image: url('https://img.magnific.com/premium-photo/paper-shape-images-background-copy-space_1169880-268959.jpg?semt=ais_hybrid&w=740&q=80');
+  background-size: cover;
+  font-family: Arial;
+  text-align: center;
+}
+
+.card {
+  background: rgb(204, 210, 214);
+  width: 500px;
+  margin: 50px auto;
+  padding: 50px;
+  border-radius: 40px;
+}
+.card {
+    box-shadow: rgb(63, 59, 59);
+
+}
+
+.my-photo {
+  width: 5px;
+  height: 5px;
+  border-radius: 5%;
+  border: 2px double rgb(107, 100, 101);
+}
+
+h1 {
+  color: rgb(20, 75, 114);
+  margin-bottom: 5px;
+}
+/* h2 {
+    color:rgb(12, 52, 86);
+    margin-left: 0%;
+}
+h2{
+    background-color: rgb(176, 181, 189);
+     width: 150px;
+     margin: 10px auto;
+     padding: 10px;
+     border-radius: 10px;
+
+} */
+
+#about{
+     background-color: rgb(193, 213, 232);
+     margin: 10px auto;
+     padding: 10px;
+     border: radius 5px ;
+}
+
+#Education{
+     background-color: rgb(193, 213, 232);
+     margin: 10px auto;
+     padding: 10px;
+     border: radius 5px ;
+}
+
+#work-experience {
+     background-color: rgb(193, 213, 232);
+     margin: 10px auto;
+     padding: 10px;
+     border: radius 5px ;
+}
+
+#hobbies {
+     background-color: rgb(193, 213, 232);
+     margin: 10px auto;
+     padding: 10px;
+     border: radius 5px ;
+}
+#Contact{
+    background-color: rgb(193, 213, 232);
+     margin: 10px auto;
+     padding: 10px;
+     border: radius 5px ;
+}
+
+
+.tagline {
+  color: rgba(20, 18, 18, 0.55);
+}
+
+ 
